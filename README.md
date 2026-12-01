@@ -7,7 +7,7 @@ A practical collection of human-first response frameworks and ready-to-use macro
 Built from 4+ years of hands-on experience supporting customers across Fintech, SaaS, Mobile Apps, and Hospitality Software using Zendesk, Freshdesk, and Front.
 
 
-🧠 My Core De-escalation Framework (H.E.A.R.T.)
+**🧠 My Core De-escalation Framework (H.E.A.R.T.)**
 
 Before sending any message during a tense situation, every response follows five simple steps:
 
@@ -25,10 +25,10 @@ Before sending any message during a tense situation, every response follows five
 💬 Ready-to-Use Response Templates
 
 
-****1. **Fintech: Delayed Transfer or Pending Settlement
+**1. Fintech: Delayed Transfer or Pending Settlement**
 
-Best used when funds have left a user's account or a merchant payout is delayed due to banking rail or webhook lag.********
-**
+**Best used when funds have left a user's account or a merchant payout is delayed due to banking rail or webhook lag.**
+
 Subject: Update on your transfer [Transaction Ref] — We're on it
 
 
@@ -46,9 +46,8 @@ Thank you so much for your patience while we get this across the finish line for
 Warm regards,
 Sonia | Customer Support Specialist
 
-**
-****2. SaaS / Hospitality Software: Active System Outage or Downtime
-******
+**2. SaaS / Hospitality Software: Active System Outage or Downtime**
+
 **Best used when a core feature (e.g., POS checkout, booking engine, or dashboard) goes down during peak hours.**
 
 
@@ -122,8 +121,7 @@ Sonia | Customer Support Specialist
 
 **5. Fintech / Payments: User Unable to Confirm If a Transaction Was Successful**
 
-**Best used when a user's screen freezes, network drops mid-payment, or they are unsure whether to retry a transfer and risk a duplicate debit.
-**
+**Best used when a user's screen freezes, network drops mid-payment, or they are unsure whether to retry a transfer and risk a duplicate debit**
 
 Subject: Confirmation on your [Amount] transaction ([Transaction Ref])
 
@@ -152,8 +150,7 @@ Warm regards,
 Sonia | Customer Support Specialist.
 
 
-**6. SaaS / Billing: Subscription Renewal Refund Request (Policy Refusal with Empathy)
-**
+**6. SaaS / Billing: Subscription Renewal Refund Request (Policy Refusal with Empathy)**
 
 **Best used when a customer forgot to cancel before auto-renewal and requests a full refund, which is outside company policy, while keeping goodwill intact.**
 
@@ -180,8 +177,7 @@ Warm regards,
 Sonia | Customer Support Specialist.
 
 
-📊 **Business Impact of Empathetic Communication
-**
+📊**Business Impact of Empathetic Communication**
 
 **Consistent, transparent de-escalation directly strengthens key customer experience metrics:**
 
