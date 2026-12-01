@@ -196,4 +196,10 @@ Best of luck!
 ### ⭐ Found This Helpful?
 If these templates saved you time or gave you fresh ideas for your support workflows, please click the **⭐ Star** button at the top-right of this page! 
 
+---
+
+### 📂 More Customer Support Playbooks
+- **[Customer Support Bug Escalation & Triage Kit](https://github.com)** — Structured Jira bug reproduction templates and triage checklists for SaaS, Fintech, API, and mobile apps.
+
+
 Have a scenario you'd love to see added? Feel free to open an **Issue** or connect with me on [LinkedIn](https://www.linkedin.com/in/iwezu-sonia) I'd love to hear from you!
